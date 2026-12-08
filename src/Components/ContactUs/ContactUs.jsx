@@ -279,6 +279,10 @@ const ContactUs = () => {
                                             <p class="card-title fw-bold">
                                                 Software Developer
                                             </p>
+                                             <p class="card-text lead">
+                                                MERN | Figma | Wireframing | Prototyping | Usability | FigJam | Information Architecture | Angular | HTML | CSS |
+                                                Bootstrap | JavaScript
+                                            </p>
                                             <span>
                                                 <img
                                                     width="32"
