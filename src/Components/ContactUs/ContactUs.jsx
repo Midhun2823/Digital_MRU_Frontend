@@ -67,7 +67,8 @@ const ContactUs = () => {
                                     <div class="card text-center border border-dark border-2">
                                         <div class="card-header">
                                             <h4 className="fs-2 fw-bold">
-                                                Midhun Naga Sai M
+                                                 {/* Midhun Naga Sai M */}
+                                                R Muralidhar Reddy
                                             </h4>
                                         </div>
                                         <div class="card-body">
@@ -81,10 +82,8 @@ const ContactUs = () => {
                                                 Software Developer
                                             </p>
                                             <p class="card-text lead">
-                                                Java | MERN | DSA | Python |
-                                                Android | Angular | HTML | CSS |
-                                                Bootstrap | JavaScript | Jetpack
-                                                Compose
+                                                MERN | Figma | Wireframing | Prototyping | Usability | FigJam | Information Architecture | Angular | HTML | CSS |
+                                                Bootstrap | JavaScript
                                             </p>
                                             <span>
                                                 <img
@@ -95,7 +94,8 @@ const ContactUs = () => {
                                                     width="36"
                                                     src={Whatsapp_Icon}
                                                 />
-                                                +91 6300188045
+                                                  {/* +91 6300188045 */}
+                                                +91 63023 29942
                                             </span>
                                         </div>
                                         <div class="card-footer text-body-secondary">
@@ -199,7 +199,8 @@ const ContactUs = () => {
                                     <div class="card text-center border border-dark border-2">
                                         <div class="card-header">
                                             <h4 className="fs-2 fw-bold">
-                                                Midhun Naga Sai M
+                                                {/* Midhun Naga Sai M */}
+                                                R Muralidhar Reddy
                                             </h4>
                                         </div>
                                         <div class="card-body">
@@ -207,8 +208,8 @@ const ContactUs = () => {
                         MRUH (B.Tech CSE 3<sup>rd</sup> Year)
                       </p> */}
                                             {/* <p class="card-text lead">
-                        Java | MERN | DSA | Python | Android | Angular | HTML |
-                        CSS | Bootstrap | JavaScript | Jetpack Compose
+                         MERN | DSA | Android | Angular | HTML |
+                        CSS | Bootstrap | JavaScript
                       </p> */}
                                             <p class="card-title fw-bold">
                                                 MRUH - B.Tech CSE
@@ -225,7 +226,8 @@ const ContactUs = () => {
                                                     width="36"
                                                     src={Whatsapp_Icon}
                                                 />
-                                                +91 6300188045
+                                                {/* +91 6300188045 */}
+                                                +91 63023 29942
                                             </span>
                                         </div>
                                         <div class="card-footer text-body-secondary">
