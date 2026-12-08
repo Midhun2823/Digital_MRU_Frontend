@@ -100,7 +100,7 @@ const ContactUs = () => {
                                         </div>
                                         <div class="card-footer text-body-secondary">
                                             <a
-                                                href="https://www.linkedin.com/in/midhunnagasai/"
+                                                href="https://www.linkedin.com/in/remalamuralidharreddy"
                                                 className="card-link"
                                             >
                                                 <img
