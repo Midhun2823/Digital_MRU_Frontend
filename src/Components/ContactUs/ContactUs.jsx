@@ -35,7 +35,7 @@ const ContactUs = () => {
                             Contact Us
                         </h1>
                         <div className="row">
-                            <div className="col-md-12 p-5 row">
+                            {/* <div className="col-md-12 p-5 row">
                                 <h1 className="col-md-4 ">
                                     <span className="fw-bold">
                                         Phone Number:
@@ -54,7 +54,7 @@ const ContactUs = () => {
                                 <a href="mailto:2111CS010283@mallareddyuniversity.ac.in">
                                     2111CS010283@mallareddyuniversity.ac.in
                                 </a>
-                            </div>
+                            </div> */}
                             <h1 className="text-center text-decoration-underline mt-4">
                                 Developed By
                             </h1>
@@ -101,6 +101,68 @@ const ContactUs = () => {
                                         <div class="card-footer text-body-secondary">
                                             <a
                                                 href="https://www.linkedin.com/in/remalamuralidharreddy"
+                                                className="card-link"
+                                            >
+                                                <img
+                                                    src={Linkedin_Icon}
+                                                    alt="LinkedIn"
+                                                    width="60"
+                                                />
+                                            </a>
+                                            <a
+                        href="https://github.com/Muraliremala"
+                        className="card-link"
+                      >
+                        <img src={Github_Icon} alt="Github" width="60" />
+                      </a>
+                                          
+                                        </div>
+                                    </div>
+                                </Tilt>
+                            </div>
+                            <div className="col-md-6 p-5">
+                                <Tilt
+                                    options={defaultOptions}
+                                    style={{ height: "100%", width: "100%" }}
+                                >
+                                    {" "}
+                                    <div class="card text-center border border-dark border-2">
+                                        <div class="card-header">
+                                            <h4 className="fs-2 fw-bold">
+                                                Midhun Naga Sai M
+                                            </h4>
+                                        </div>
+                                        <div class="card-body">
+                                            {/* <p class="card-title fw-bold">
+                        MRUH (B.Tech CSE 3<sup>rd</sup> Year)
+                      </p> */}
+                                            <p class="card-title fw-bold">
+                                                MRUH - B.Tech CSE
+                                            </p>
+                                            <p class="card-title fw-bold">
+                                                Software Developer
+                                            </p>
+                                            <p class="card-text lead">
+                                                Java | MERN | DSA | Python |
+                                                Android | Angular | HTML | CSS |
+                                                Bootstrap | JavaScript | Jetpack
+                                                Compose
+                                            </p>
+                                            <span>
+                                                <img
+                                                    width="32"
+                                                    src={Call_Icon}
+                                                />{" "}
+                                                <img
+                                                    width="36"
+                                                    src={Whatsapp_Icon}
+                                                />
+                                                +91 6300188045
+                                            </span>
+                                        </div>
+                                        <div class="card-footer text-body-secondary">
+                                            <a
+                                                href="https://www.linkedin.com/in/midhunnagasai/"
                                                 className="card-link"
                                             >
                                                 <img
